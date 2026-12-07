@@ -1,6 +1,6 @@
 # 快速開始
 
-[回首頁](https://github.com/AllanYiin/RoutineKeel/wiki/Home) · [設計與定稿](https://github.com/AllanYiin/RoutineKeel/wiki/Workflow-Design) · [FAQ](https://github.com/AllanYiin/RoutineKeel/wiki/FAQ)
+[回技術文件目錄](https://github.com/AllanYiin/RoutineKeel/wiki/Technical-Home) · [設計與定稿](https://github.com/AllanYiin/RoutineKeel/wiki/Workflow-Design) · [FAQ](https://github.com/AllanYiin/RoutineKeel/wiki/FAQ)
 
 目標是從完整產品包建立本機工作區，連接桌面宿主，完成一個可檢查結果的文字工作流。本頁適用 0.5.7 文件基準；實際平台可用性以包內就緒收據及[版本頁](https://github.com/AllanYiin/RoutineKeel/wiki/Versions-and-Limitations)為準。
 

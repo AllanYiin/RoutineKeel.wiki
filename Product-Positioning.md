@@ -1,6 +1,6 @@
 # 產品定位與適用情境
 
-[回首頁](https://github.com/AllanYiin/RoutineKeel/wiki/Home) · [功能總覽](https://github.com/AllanYiin/RoutineKeel/wiki/Features)
+[回技術文件目錄](https://github.com/AllanYiin/RoutineKeel/wiki/Technical-Home) · [功能總覽](https://github.com/AllanYiin/RoutineKeel/wiki/Features)
 
 ## 一句話定位
 

@@ -1,6 +1,6 @@
 # 執行、驗收與交付
 
-[回首頁](https://github.com/AllanYiin/RoutineKeel/wiki/Home) · [架構與識別碼](https://github.com/AllanYiin/RoutineKeel/wiki/Architecture) · [FAQ](https://github.com/AllanYiin/RoutineKeel/wiki/FAQ)
+[回技術文件目錄](https://github.com/AllanYiin/RoutineKeel/wiki/Technical-Home) · [架構與識別碼](https://github.com/AllanYiin/RoutineKeel/wiki/Architecture) · [FAQ](https://github.com/AllanYiin/RoutineKeel/wiki/FAQ)
 
 前置條件是已有可執行的定稿版本、有效的必要工具綁定、可使用的輸入，以及已啟動的獨立 Worker（佇列模式）。本頁說明提交後如何判斷工作進度、處理校閱與確認正式成果。
 

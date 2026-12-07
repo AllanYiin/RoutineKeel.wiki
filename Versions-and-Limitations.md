@@ -1,6 +1,6 @@
 # 版本與限制
 
-[回首頁](https://github.com/AllanYiin/RoutineKeel/wiki/Home) · [功能總覽](https://github.com/AllanYiin/RoutineKeel/wiki/Features)
+[回技術文件目錄](https://github.com/AllanYiin/RoutineKeel/wiki/Technical-Home) · [功能總覽](https://github.com/AllanYiin/RoutineKeel/wiki/Features)
 
 **查核日期：2026-12-05（Asia/Taipei）。** 本頁分開記錄原始碼、公開發行、候選驗收及仍缺的證據，避免把開發完成與所有使用環境驗收混為一談。
 

@@ -1,6 +1,6 @@
 # 整合與擴充
 
-[回首頁](https://github.com/AllanYiin/RoutineKeel/wiki/Home) · [功能總覽](https://github.com/AllanYiin/RoutineKeel/wiki/Features) · [版本與限制](https://github.com/AllanYiin/RoutineKeel/wiki/Versions-and-Limitations)
+[回技術文件目錄](https://github.com/AllanYiin/RoutineKeel/wiki/Technical-Home) · [功能總覽](https://github.com/AllanYiin/RoutineKeel/wiki/Features) · [版本與限制](https://github.com/AllanYiin/RoutineKeel/wiki/Versions-and-Limitations)
 
 本頁提供宿主連線與擴充能力的入口。它描述 RoutineKeel 的現有實作範圍；第三方服務是否可用，仍須依目標環境的工具清冊、實際版本、資格與授權確認。
 

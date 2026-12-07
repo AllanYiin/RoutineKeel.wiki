@@ -1,6 +1,6 @@
 # 已開發功能總覽
 
-[回首頁](https://github.com/AllanYiin/RoutineKeel/wiki/Home) · [版本與限制](https://github.com/AllanYiin/RoutineKeel/wiki/Versions-and-Limitations)
+[回技術文件目錄](https://github.com/AllanYiin/RoutineKeel/wiki/Technical-Home) · [版本與限制](https://github.com/AllanYiin/RoutineKeel/wiki/Versions-and-Limitations)
 
 本頁盤點 2026-12-05 原始碼基準中的功能。**「已實作」表示存在相應程式路徑與操作文件；「已有驗收紀錄」只涵蓋該紀錄指定的候選、環境與案例。** 本次整理沒有重跑這些產品測試，也沒有把舊候選的驗收直接套用至 0.5.7。
 

@@ -1,6 +1,6 @@
 # 架構與核心概念
 
-[回首頁](https://github.com/AllanYiin/RoutineKeel/wiki/Home) · [整合與擴充](https://github.com/AllanYiin/RoutineKeel/wiki/Integrations)
+[回技術文件目錄](https://github.com/AllanYiin/RoutineKeel/wiki/Technical-Home) · [整合與擴充](https://github.com/AllanYiin/RoutineKeel/wiki/Integrations)
 
 RoutineKeel 以 Python／CPython、uv、SQLite 與 FileLock 為基礎，在本機工作區保存設計與執行資料。日常操作由桌面宿主驅動；使用佇列時，由使用者另行啟動的 Worker 負責領取與執行。
 

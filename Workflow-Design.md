@@ -1,6 +1,6 @@
 # 工作流設計與定稿
 
-[回首頁](https://github.com/AllanYiin/RoutineKeel/wiki/Home) · [執行與交付](https://github.com/AllanYiin/RoutineKeel/wiki/Execution-and-Delivery)
+[回技術文件目錄](https://github.com/AllanYiin/RoutineKeel/wiki/Technical-Home) · [執行與交付](https://github.com/AllanYiin/RoutineKeel/wiki/Execution-and-Delivery)
 
 本頁說明如何把任務變成可執行版本。前置條件是工作區已準備、宿主已連線，並知道預期輸入、交付內容及成功條件。缺少的細節可以在訪談中補齊。
 
